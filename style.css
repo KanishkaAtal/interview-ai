@@ -17,6 +17,20 @@ header {
     padding: 20px 8%;
     background-color: white;
 }
+#about {
+    text-align: center;
+    padding: 50px 8%;
+    background-color: white;
+}
+
+#about h2 {
+    margin-bottom: 20px;
+}
+
+#about p {
+    color: #666;
+    line-height: 1.6;
+}
 
 nav a {
     text-decoration: none;
@@ -70,4 +84,26 @@ footer {
     text-align: center;
     padding: 25px;
     margin-top: 50px;
+}
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .feature-container {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
 }
