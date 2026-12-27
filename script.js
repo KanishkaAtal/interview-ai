@@ -19,24 +19,83 @@ topButton.addEventListener("click", function() {
 });
 const resumeFile = document.getElementById("resumeFile");
 const fileName = document.getElementById("fileName");
+const fileSize = document.getElementById("fileSize");
+
+const removeBtn = document.getElementById("removeBtn");
 const analyzeBtn = document.getElementById("analyzeBtn");
+
+const pdfPreview = document.getElementById("pdfPreview");
 const analysisResult = document.getElementById("analysisResult");
 
-resumeFile.addEventListener("change", function() {
+let selectedResume = null;
+let resumeURL = null;
 
-    if (resumeFile.files.length > 0) {
-        fileName.textContent = resumeFile.files[0].name;
+// Resume Upload
+resumeFile.addEventListener("change", function () {
+
+    const file = resumeFile.files[0];
+
+    if (!file) return;
+
+    if (file.type !== "application/pdf") {
+        alert("Please upload a PDF file.");
+        resumeFile.value = "";
+        return;
+    }
+
+    if (file.size > 5 * 1024 * 1024) {
+        alert("File size must be less than 5 MB.");
+        resumeFile.value = "";
+        return;
+    }
+
+    selectedResume = file;
+
+    fileName.textContent = file.name;
+
+    fileSize.textContent =
+        "File Size: " + (file.size / 1024 / 1024).toFixed(2) + " MB";
+
+    resumeURL = URL.createObjectURL(file);
+
+    pdfPreview.innerHTML = `
+        <iframe src="${resumeURL}"></iframe>
+    `;
+
+    analysisResult.textContent = "";
+
+});
+
+// Remove Resume
+removeBtn.addEventListener("click", function () {
+
+    resumeFile.value = "";
+
+    selectedResume = null;
+
+    fileName.textContent = "No file selected";
+
+    fileSize.textContent = "";
+
+    pdfPreview.innerHTML = "";
+
+    analysisResult.textContent = "";
+
+    if (resumeURL) {
+        URL.revokeObjectURL(resumeURL);
+        resumeURL = null;
     }
 
 });
 
-analyzeBtn.addEventListener("click", function() {
+// Analyze Resume
+analyzeBtn.addEventListener("click", function () {
 
-    if (resumeFile.files.length === 0) {
+    if (!selectedResume) {
         analysisResult.textContent = "Please upload your resume first.";
-    } 
-    else {
-        analysisResult.textContent = "Resume uploaded successfully! AI analysis will be available soon.";
+    } else {
+        analysisResult.textContent =
+            "Resume is ready for AI analysis!";
     }
 
 });

@@ -65,16 +65,25 @@
     <p>Upload your resume to get started.</p>
 
     <div class="upload-box">
+
         <input type="file" id="resumeFile" accept=".pdf">
 
         <p id="fileName">No file selected</p>
 
+        <p id="fileSize"></p>
+
+        <button id="removeBtn">Remove Resume</button>
+
         <button id="analyzeBtn">Analyze Resume</button>
+
     </div>
+
+    <div id="pdfPreview"></div>
 
     <div id="analysisResult"></div>
 </section>
 
+    
    <section id="about">
     <h2>About Interview AI</h2>
     <p>
