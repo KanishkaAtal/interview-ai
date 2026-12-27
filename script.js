@@ -17,3 +17,26 @@ topButton.addEventListener("click", function() {
         behavior: "smooth"
     });
 });
+const resumeFile = document.getElementById("resumeFile");
+const fileName = document.getElementById("fileName");
+const analyzeBtn = document.getElementById("analyzeBtn");
+const analysisResult = document.getElementById("analysisResult");
+
+resumeFile.addEventListener("change", function() {
+
+    if (resumeFile.files.length > 0) {
+        fileName.textContent = resumeFile.files[0].name;
+    }
+
+});
+
+analyzeBtn.addEventListener("click", function() {
+
+    if (resumeFile.files.length === 0) {
+        analysisResult.textContent = "Please upload your resume first.";
+    } 
+    else {
+        analysisResult.textContent = "Resume uploaded successfully! AI analysis will be available soon.";
+    }
+
+});
