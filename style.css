@@ -85,19 +85,6 @@ nav a:hover {
     margin-top: 20px;
     font-weight: bold;
 }
- {
-    margin: 20px 0;
-}
-
-#fileName {
-    margin: 15px 0;
-    color: #555;
-}
-
-#analysisResult {
-    margin-top: 20px;
-    font-weight: bold;
-}
 .upload-box button {
     margin: 10px;
 }
@@ -116,6 +103,77 @@ nav a:hover {
 
 #analysisResult {
     margin: 20px auto;
+    color: #635bff;
+}
+#questions {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.question-box {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.question-box label {
+    display: block;
+    text-align: left;
+    margin: 15px 0 8px;
+}
+
+.question-box select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.question-box button {
+    margin-top: 20px;
+}
+
+#questionResult {
+    margin-top: 25px;
+    line-height: 1.8;
+}
+#questionResult {
+    margin-top: 25px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#questionResult h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#questionResult ol {
+    padding-left: 25px;
+}
+
+#questionResult li {
+    margin-bottom: 10px;
+}
+#answerSection {
+    margin-top: 25px;
+}
+
+#userAnswer {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+#answerStatus {
+    margin-top: 15px;
     color: #635bff;
 }
 

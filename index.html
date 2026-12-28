@@ -17,6 +17,7 @@
 <nav>
             <a href="#features">Features</a>
             <a href="#about">About</a>
+            <a href="#questions">Practice</a>
             <button id="startBtn">
     Get Started
 </button>
@@ -81,6 +82,53 @@
     <div id="pdfPreview"></div>
 
     <div id="analysisResult"></div>
+</section>
+<!-- Interview Questions Section -->
+
+<section id="questions">
+    <h2>Practice Interview Questions</h2>
+
+    <p>Select your interview preferences.</p>
+
+    <div class="question-box">
+
+        <label for="category">Interview Category</label>
+
+        <select id="category">
+            <option value="technical">Technical</option>
+            <option value="hr">HR</option>
+            <option value="behavioral">Behavioral</option>
+        </select>
+
+        <label for="difficulty">Difficulty Level</label>
+
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <button id="generateBtn">Generate Questions</button>
+
+        <div id="questionResult"></div>
+
+<div id="answerSection" style="display: none;">
+
+    <h3 id="currentQuestion"></h3>
+
+    <textarea
+        id="userAnswer"
+        placeholder="Write your answer here..."
+        rows="5">
+    </textarea>
+
+    <button id="nextBtn">Next Question</button>
+
+    <p id="answerStatus"></p>
+
+</div>
+
+    </div>
 </section>
 
     
