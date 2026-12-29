@@ -291,3 +291,50 @@ analyzeBtn.addEventListener("click", function() {
     }
 
 });
+
+const questions = [
+    "Tell me about yourself.",
+    "What are your strengths and weaknesses?",
+    "Why should we hire you?",
+    "Where do you see yourself in five years?",
+    "Explain your favourite project."
+];
+
+let questionIndex = 0;
+
+const questionText = document.getElementById("questionText");
+const questionNumber = document.getElementById("questionNumber");
+
+const nextQuestionBtn = document.getElementById("practiceNextBtn");
+const prevQuestionBtn = document.getElementById("prevBtn");
+
+function showQuestion() {
+
+    questionText.textContent = questions[questionIndex];
+
+    questionNumber.textContent =
+        `Question ${questionIndex + 1}`;
+
+}
+
+nextQuestionBtn.addEventListener("click", function() {
+
+    if (questionIndex < questions.length - 1) {
+
+        questionIndex++;
+        showQuestion();
+
+    }
+
+});
+
+prevQuestionBtn.addEventListener("click", function() {
+
+    if (questionIndex > 0) {
+
+        questionIndex--;
+        showQuestion();
+
+    }
+
+});

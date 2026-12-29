@@ -83,6 +83,7 @@
 
     <div id="analysisResult"></div>
 </section>
+
 <!-- Interview Questions Section -->
 
 <section id="questions">
@@ -112,27 +113,52 @@
 
         <div id="questionResult"></div>
 
-<div id="answerSection" style="display: none;">
+        <div id="answerSection" style="display: none;">
 
-    <h3 id="currentQuestion"></h3>
+            <h3 id="currentQuestion"></h3>
 
-    <textarea
-        id="userAnswer"
-        placeholder="Write your answer here..."
-        rows="5">
-    </textarea>
+            <textarea
+                id="userAnswer"
+                placeholder="Write your answer here..."
+                rows="5">
+            </textarea>
 
-    <button id="nextBtn">Next Question</button>
+            <button id="nextBtn">Next Question</button>
 
-    <p id="answerStatus"></p>
+            <p id="answerStatus"></p>
 
-</div>
-
+        </div>
     </div>
 </section>
 
-    
-   <section id="about">
+<!-- Interview Practice Interface -->
+
+<section id="interview" class="interview-section">
+
+    <h2>Practice Your Interview</h2>
+
+    <p>Prepare yourself with interview questions.</p>
+
+    <div class="interview-box">
+
+        <h3 id="questionNumber">Question 1</h3>
+
+        <p id="questionText">
+            Tell me about yourself.
+        </p>
+
+        <div class="interview-buttons">
+
+            <button id="prevBtn">Previous</button>
+
+            <button id="practiceNextBtn">Next</button>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="about">
     <h2>About Interview AI</h2>
     <p>
         Interview AI helps students prepare for job interviews
